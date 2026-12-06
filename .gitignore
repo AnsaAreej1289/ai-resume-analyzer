@@ -1,0 +1,9 @@
+node_modules
+.env
+.env.*
+!.env.example
+dist
+*.log
+resume-ai/
+server/utils/client/
+server/listmodels.js
